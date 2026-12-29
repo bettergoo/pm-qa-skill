@@ -1,0 +1,1 @@
+{"cp": "CP-001", "timestamp": "2026-12-29T21:20:24", "summary": "初始化 pm-qa 项目备忘基线", "changes": ["登记 SKILL.md、scripts/record.py、README.md 为 canonical 产出物", "补充 CONTEXT.md 背景、目标/非目标、硬约束与术语口径", "更新 BRIEF.md 一句话目标与当前阶段"], "synced_files": ["README.md", "SKILL.md", "scripts/record.py"]}
